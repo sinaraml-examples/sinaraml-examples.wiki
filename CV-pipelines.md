@@ -30,6 +30,8 @@ This step checks and cleans the dataset, transforming the markup, divides datase
 To run the step do:
 1. Clone git repository:
 ```
+git clone --recursive https://github.com/sinaraml-examples/classification_rest-data_prep.git
+cd classification_rest-data_prep
 ```
 2. Run step:
 ```
@@ -41,6 +43,8 @@ This step trains a model using sets made by the data prep step.
 To run the step do:
 1. Clone git repository:
 ```
+git clone --recursive https://github.com/sinaraml-examples/classification_rest-model_train.git
+cd classification_rest-model_train
 ```
 2. Run step:
 ```
@@ -52,6 +56,8 @@ This step packs model to a BentoService using BentoML library and SinaraML Libra
 To run the step do:
 1. Clone git repository:
 ```
+git clone --recursive https://github.com/sinaraml-examples/classification_rest-model_pack.git
+cd classification_rest-model_pack
 ```
 2. Run step:
 ```
@@ -63,6 +69,8 @@ This step tests the model loaded from bentoservice, builds metrics and graphs.
 To run the step do:
 1. Clone git repository:
 ```
+git clone --recursive https://github.com/sinaraml-examples/classification_rest-model_eval.git
+cd classification_rest-model_eval
 ```
 2. Run step:
 ```
@@ -74,6 +82,8 @@ This step tests the REST API from bentoservice.
 To run the step do:
 1. Clone git repository:
 ```
+git clone --recursive https://github.com/sinaraml-examples/classification_rest-model_test.git
+cd classification_rest-model_test
 ```
 2. Run step:
 ```

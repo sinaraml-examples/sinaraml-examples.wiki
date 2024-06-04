@@ -1,3 +1,5 @@
+[Home](https://github.com/MrLIk/sinaraml_wiki/wiki)
+
 <details><summary>CV pipelines</summary>
 
   - [classification_rest](https://github.com/MrLIk/sinaraml_wiki/wiki/classification_rest)

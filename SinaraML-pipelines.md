@@ -14,4 +14,6 @@ Example pipeline includes 5 steps, which must be run sequentially:
 Warning
 
 Creating new pipeline from examples are not recommended since examples can be outdated and use old version if the SinaraML Library. Please see [Creating New Pipeline Tutorial](https://github.com/4-DS/sinara-tutorials/wiki/SinaraML-Creating-new-pipeline-tutorial)
-1. Data Load
+## 1. Data Load
+## 2. Data Preparation
+## 3. Model Train

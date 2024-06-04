@@ -1,0 +1,5 @@
+- CV pipelines
+  - [1]
+  - [2]
+- ML pipelines
+  - [house_price](https://github.com/MrLIk/sinaraml_wiki/wiki/house_price)

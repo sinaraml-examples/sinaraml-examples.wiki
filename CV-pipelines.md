@@ -25,26 +25,56 @@ cd classification_rest-data_load
 python step.dev.py
 ```
 ## 2. Data Preparation
+This step checks and cleans the dataset, transforming the markup, divides dataset samples into train, valid and test, reviews and processes data from the the Data load step.  
+
+To run the step do:
+1. Clone git repository:
+```
+```
 2. Run step:
 ```
 python step.dev.py
 ```
 ## 3. Model Train
+This step trains a model using sets made by the data prep step.  
+
+To run the step do:
+1. Clone git repository:
+```
+```
 2. Run step:
 ```
 python step.dev.py
 ```
 ## 4. Model Pack
+This step packs model to a BentoService using BentoML library and SinaraML Library ONNX Artifacts.  
+
+To run the step do:
+1. Clone git repository:
+```
+```
 2. Run step:
 ```
 python step.dev.py
 ```
 ## 5. Model Eval
+This step tests the model loaded from bentoservice, builds metrics and graphs.  
+
+To run the step do:
+1. Clone git repository:
+```
+```
 2. Run step:
 ```
 python step.dev.py
 ```
 ## 6. Model Test
+This step tests the REST API from bentoservice.  
+
+To run the step do:
+1. Clone git repository:
+```
+```
 2. Run step:
 ```
 python step.dev.py

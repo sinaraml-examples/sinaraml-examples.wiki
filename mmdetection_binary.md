@@ -1,0 +1,1 @@
+SinaraML CV Binary Serving Pipeline Example

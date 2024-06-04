@@ -1,4 +1,4 @@
-# SinaraML Pipeline Example
+# house_price
 
 Following example shows how to build a model serving pipeline from a raw dataset to a ML-Model docker container with REST API.
 ML-pipeline is based on SinaraML Framework and tools.

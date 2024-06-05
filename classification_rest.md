@@ -7,6 +7,8 @@ Demonstration of an example of a quick-start cv pipeline for training a neural n
 An example of cv pipeline for training a neural network classificator with a ResNet18 backbone on open data from the CIFAR10 dataset. The model is trained using CrossEntropyLoss, SGD optimizer and CosineAnnealingLR scheduler.  
 
 Following example shows how to build a model serving pipeline from a raw dataset to a ML-Model docker container using BentoService with REST API.  
+> [!WARNING]
+> Creating new pipeline from examples are not recommended since examples can be outdated and use old version if the SinaraML Library. Please see [Creating New Pipeline Tutorial](https://github.com/4-DS/sinara-tutorials/wiki/SinaraML-Creating-new-pipeline-tutorial)
 
 ## 1. Data Load
 This step downloads a CIFAR10 dataset from the internet and converts it to SinaraML Archive that can be read by Apache spark later in efficient way. This step used to load external raw data to the platform and convert it to correct versioned store structure - SinaraML Archive.  

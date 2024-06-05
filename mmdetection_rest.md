@@ -113,7 +113,7 @@ To build model image do the following:
 sinara model containerize
 ```
 3. Enter a path to bento service's model.zip inside your running dev Jupyter environment
-   ![Bento service path](https://raw.githubusercontent.com/4-DS/sinara-tutorials/main/images/get_bentoservice_path_from_model_pack.png "runinfo.json")
+![Bento service path](images/get_bentoservice_path.png)
 5. Enter repository url to push image to (enter "local" to use local docker repository on machine where docker is installed)
 6. When docker build command finishes running it will output a model image name
 

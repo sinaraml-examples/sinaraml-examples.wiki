@@ -1,3 +1,4 @@
+## Info
 > [!IMPORTANT]
 > Please read [Known Issues](https://github.com/4-DS/sinara-tutorials/wiki/Sinara-ML-Known-issues) to address inconvenience that you can experience while running pipelines. 
 
